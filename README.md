@@ -37,7 +37,7 @@ ShopEZ is a full-stack, aesthetically driven e-commerce platform built with the 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YashJangid04/shopez.git
+git clone https://github.com/VisheshAgarwal215/shopez.git
 cd shopez
 ```
 
